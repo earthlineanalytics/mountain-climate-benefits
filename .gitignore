@@ -1,0 +1,12 @@
+# data, outputs and local environment stay out of the repository
+/carbon_stock_data/
+/carbon_flux_data/
+/irrecoverable_data/
+/other_data/
+/study_area/
+/outputs/
+/figure_outputs/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

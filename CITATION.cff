@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below and this repository."
+title: "Code for: Natural climate-regulating benefits of mountain systems"
+type: software
+authors:
+  - family-names: McDowell
+    given-names: Graham
+    affiliation: "Yellowstone to Yukon Conservation Initiative, Canmore, AB, Canada; University of British Columbia, Institute for Resources, Environment, and Sustainability, Vancouver, BC, Canada"
+  - family-names: Berman
+    given-names: Ethan E.
+    affiliation: "Earthline Analytics, Canmore, AB, Canada"
+contact:
+  - family-names: Berman
+    given-names: Ethan E.
+    email: ethan@earthlineanalytics.com
+license: MIT
+repository-code: "https://github.com/earthlineanalytics/mountain-climate-benefits"
+# doi: add the Zenodo DOI of the code archive here
+preferred-citation:
+  type: article
+  title: "Natural climate-regulating benefits of mountain systems"
+  authors:
+    - family-names: McDowell
+      given-names: Graham
+    - family-names: Berman
+      given-names: Ethan E.
+  journal: "Cell Reports Sustainability"
+  status: submitted
+  # doi: add the article DOI here on publication

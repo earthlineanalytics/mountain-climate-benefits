@@ -1,0 +1,22 @@
+# Python 3.14.3
+# Versions used to produce the results in the paper.
+
+earthengine-api==1.6.11
+geemap==0.36.4
+pandas==2.3.3
+numpy==2.3.3
+matplotlib==3.10.7
+
+# local raster and vector preprocessing
+# (mask_carbon_stocks, fix_scan_lines_artifact_soc_sothe_krigging)
+rasterio==1.5.0
+rioxarray==0.21.0
+xarray==2025.11.0
+geopandas==1.1.2
+shapely==2.1.2
+scipy==1.17.0
+PyKrige==1.7.3
+
+# notebook runtime
+ipykernel==6.30.1
+jupyterlab==4.4.9
