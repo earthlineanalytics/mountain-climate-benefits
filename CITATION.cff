@@ -18,7 +18,14 @@ contact:
     orcid: "https://orcid.org/0000-0001-6112-6211"
 license: MIT
 repository-code: "https://github.com/earthlineanalytics/mountain-climate-benefits"
-# doi: add the Zenodo DOI of the code archive here
+doi: 10.5281/zenodo.25532254
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25532254
+    description: "Archived code (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25532863
+    description: "Data layers generated in the study"
 preferred-citation:
   type: article
   title: "Natural climate-regulating benefits of mountain systems"

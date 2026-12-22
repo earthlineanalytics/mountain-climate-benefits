@@ -144,7 +144,11 @@ Please cite the article:
 
 > McDowell, G. & Berman, E. E. Natural climate-regulating benefits of mountain systems. *Cell Reports Sustainability* (in revision).
 
-and the archived version of this code on Zenodo (DOI to be added on publication). Citation metadata is in `CITATION.cff`.
+and the archived version of this code on Zenodo: https://doi.org/10.5281/zenodo.25532254 (this DOI always resolves to the latest version).
+
+The carbon stock, manageable, vulnerable and irrecoverable carbon, hot spot and ecosystem classification layers generated in the study are archived on Zenodo as GeoTIFFs: https://doi.org/10.5281/zenodo.25532863
+
+Citation metadata is in `CITATION.cff`.
 
 ## License
 
