@@ -6,13 +6,16 @@ authors:
   - family-names: McDowell
     given-names: Graham
     affiliation: "Yellowstone to Yukon Conservation Initiative, Canmore, AB, Canada; University of British Columbia, Institute for Resources, Environment, and Sustainability, Vancouver, BC, Canada"
+    orcid: "https://orcid.org/0000-0003-2302-2598"
   - family-names: Berman
     given-names: Ethan E.
     affiliation: "Earthline Analytics, Canmore, AB, Canada"
+    orcid: "https://orcid.org/0000-0001-6112-6211"
 contact:
   - family-names: Berman
     given-names: Ethan E.
     email: ethan@earthlineanalytics.com
+    orcid: "https://orcid.org/0000-0001-6112-6211"
 license: MIT
 repository-code: "https://github.com/earthlineanalytics/mountain-climate-benefits"
 # doi: add the Zenodo DOI of the code archive here
@@ -22,8 +25,10 @@ preferred-citation:
   authors:
     - family-names: McDowell
       given-names: Graham
+      orcid: "https://orcid.org/0000-0003-2302-2598"
     - family-names: Berman
       given-names: Ethan E.
+      orcid: "https://orcid.org/0000-0001-6112-6211"
   journal: "Cell Reports Sustainability"
   status: submitted
   # doi: add the article DOI here on publication
